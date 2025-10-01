@@ -1,0 +1,21 @@
+{
+  "name": "quiz-app-without-any-api",
+  "version": "1.0.0",
+  "description": "A quiz application built using Bootstrap, Sass, JS, and HTML.",
+  "main": "./index.js",
+  "scripts": {
+    "start": "sass src/scss:dist/css --watch"
+  },
+  "keywords": [
+    "quiz-app",
+    "bootstrap",
+    "sass",
+    "javascript",
+    "html"
+  ],
+  "author": "Muhammad Shoaib",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.82.0"
+  }
+}
